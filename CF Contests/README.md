@@ -1,11 +1,10 @@
-# Codeforces Contests Log
+# 🏆 Codeforces Contests Log
 
 This directory logs my live contest rounds, participation stats, and upsolving history from **Codeforces Rounds**.
 
 **Profile:** [@Raj0106](https://codeforces.com/profile/Raj0106)  
-**Current Rating:** **1332** (Pupil) *(Max: 1345)*  
-**Contests Participated:** **8+**  
-**Total Contest Problems Logged:** **15 Solved + Target Upsolve**
+**Current Rating:** **1394** (Pupil) *(Max: **1462** Specialist)*  
+**Total Contest Problems Logged:** **20 Solved + Target Upsolve**
 
 > 💡 **Workflow Note:** Following the repository rules, all solved contest solutions are moved directly into their respective difficulty folders ([`Rating_0800_1100/`](../Codeforces/Rating_0800_1100/), [`Rating_1200_1400/`](../Codeforces/Rating_1200_1400/), and [`Rating_1500_plus/`](../Codeforces/Rating_1500_plus/)). Unsolved contest problems are moved to [`Codeforces/Upsolve/`](../Codeforces/Upsolve/).
 
@@ -19,6 +18,8 @@ This directory logs my live contest rounds, participation stats, and upsolving h
 | 2 | **Round 1131 (Div. 3)** | 2026-10-31 | 4 (A, B, C, D) | Fast implementation & greedy | [2278A](../Codeforces/Rating_0800_1100/2278A.cpp), [2278B](../Codeforces/Rating_0800_1100/2278B.cpp), [2278C](../Codeforces/Rating_0800_1100/2278C.cpp), [2278D](../Codeforces/Rating_1200_1400/2278D.cpp) |
 | 3 | **Round 2283 / Div. 2** | 2026-11-04 | 3 (A, B, C) | Div. 2 Problem C tree DP | [2283A](../Codeforces/Rating_0800_1100/2283A.cpp), [2238B](../Codeforces/Rating_0800_1100/2238B.cpp), [2238C](../Codeforces/Rating_1200_1400/2238C.cpp) |
 | 4 | **Round 1133 (Div. 2)** | 2026-11-07 | 4 (A, B, C, E) | Solved 4 in Div. 2; D in Upsolve | [2280A](../Codeforces/Rating_0800_1100/2280A.cpp), [2280B](../Codeforces/Rating_0800_1100/2280B.cpp), [2280C](../Codeforces/Rating_1200_1400/2280C.cpp), [2280E](../Codeforces/Rating_1500_plus/2280E.cpp) |
+| 5 | **Round 1074 (Div. 4)** | 2026-11-15 | 2 (A, B) | Fast Div. 4 warmup | [1074A](../Codeforces/Rating_0800_1100/1074A.cpp), [1074B](../Codeforces/Rating_0800_1100/1074B.cpp) |
+| 6 | **Round 2285** | 2026-12-06 | 3 (A, B, C) | Reached Specialist peak (1462) | [2285A](../Codeforces/Rating_0800_1100/2285A.cpp), [2285B](../Codeforces/Rating_0800_1100/2285B.cpp), [2285C](../Codeforces/Rating_1200_1400/2285C.cpp) |
 
 ---
 
@@ -47,6 +48,15 @@ This directory logs my live contest rounds, participation stats, and upsolving h
 - **2280C** (Div. 2 C - ~1400) ➔ [`Codeforces/Rating_1200_1400/2280C.cpp`](../Codeforces/Rating_1200_1400/2280C.cpp)
 - **2280D** (Div. 2 D - Target Upsolve) ➔ [`Codeforces/Upsolve/2280D.cpp`](../Codeforces/Upsolve/2280D.cpp)
 - **2280E** (Div. 2 E - ~1700-1800) ➔ [`Codeforces/Rating_1500_plus/2280E.cpp`](../Codeforces/Rating_1500_plus/2280E.cpp)
+
+### Codeforces Round 1074 (Div. 4)
+- **1074A** (Div. 4 A - ~800) ➔ [`Codeforces/Rating_0800_1100/1074A.cpp`](../Codeforces/Rating_0800_1100/1074A.cpp)
+- **1074B** (Div. 4 B - ~800) ➔ [`Codeforces/Rating_0800_1100/1074B.cpp`](../Codeforces/Rating_0800_1100/1074B.cpp)
+
+### Codeforces Round 2285
+- **2285A** (Composite Permutation - 800) ➔ [`Codeforces/Rating_0800_1100/2285A.cpp`](../Codeforces/Rating_0800_1100/2285A.cpp)
+- **2285B** (Diverse String - 1100) ➔ [`Codeforces/Rating_0800_1100/2285B.cpp`](../Codeforces/Rating_0800_1100/2285B.cpp)
+- **2285C** (Max Substitution - 1400) ➔ [`Codeforces/Rating_1200_1400/2285C.cpp`](../Codeforces/Rating_1200_1400/2285C.cpp)
 
 ---
 

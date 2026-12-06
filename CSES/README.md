@@ -2,7 +2,7 @@
 
 This directory contains my solutions to the **[CSES Problem Set](https://cses.fi/problemset/)** in modern C++.
 
-**Total Solved:** 34 / 300+
+**Total Solved:** 35 / 300+
 
 ---
 
@@ -35,12 +35,43 @@ This directory contains my solutions to the **[CSES Problem Set](https://cses.fi
 - [x] [Factory Machines](02_Sorting_Searching/Factory_Machines.cpp)
 - [x] [Subarray Sums I](02_Sorting_Searching/Subarray_sum_1.cpp)
 
-### 04. Graph Algorithms (5 Solved)
+### 04. Graph Algorithms (5 / 36 Solved)
 - [x] [Counting Rooms](04_Graph_Algorithms/Counting_rooms.cpp)
+- [ ] [Labyrinth](04_Graph_Algorithms/Labyrinth.cpp)
 - [x] [Building Roads](04_Graph_Algorithms/Building_Roads.cpp)
 - [x] [Message Route](04_Graph_Algorithms/Message_Route.cpp)
 - [x] [Building Teams](04_Graph_Algorithms/Building_Teams.cpp)
 - [x] [Round Trip](04_Graph_Algorithms/Round_trip.cpp)
+- [ ] [Monsters](04_Graph_Algorithms/Monsters.cpp)
+- [ ] [Shortest Routes I](04_Graph_Algorithms/Shortest_Routes_I.cpp)
+- [ ] [Shortest Routes II](04_Graph_Algorithms/Shortest_Routes_II.cpp)
+- [ ] [High Score](04_Graph_Algorithms/High_Score.cpp)
+- [ ] [Flight Discount](04_Graph_Algorithms/Flight_Discount.cpp)
+- [ ] [Cycle Finding](04_Graph_Algorithms/Cycle_Finding.cpp)
+- [ ] [Flight Routes](04_Graph_Algorithms/Flight_Routes.cpp)
+- [ ] [Round Trip II](04_Graph_Algorithms/Round_Trip_II.cpp)
+- [ ] [Course Schedule](04_Graph_Algorithms/Course_Schedule.cpp)
+- [ ] [Longest Flight Route](04_Graph_Algorithms/Longest_Flight_Route.cpp)
+- [ ] [Game Routes](04_Graph_Algorithms/Game_Routes.cpp)
+- [ ] [Investigation](04_Graph_Algorithms/Investigation.cpp)
+- [ ] [Planets Queries I](04_Graph_Algorithms/Planets_Queries_I.cpp)
+- [ ] [Planets Queries II](04_Graph_Algorithms/Planets_Queries_II.cpp)
+- [ ] [Planets Cycles](04_Graph_Algorithms/Planets_Cycles.cpp)
+- [ ] [Road Reparation](04_Graph_Algorithms/Road_Reparation.cpp)
+- [ ] [Road Construction](04_Graph_Algorithms/Road_Construction.cpp)
+- [ ] [Flight Routes Check](04_Graph_Algorithms/Flight_Routes_Check.cpp)
+- [ ] [Planets and Kingdoms](04_Graph_Algorithms/Planets_and_Kingdoms.cpp)
+- [ ] [Giant Pizza](04_Graph_Algorithms/Giant_Pizza.cpp)
+- [ ] [Coin Collector](04_Graph_Algorithms/Coin_Collector.cpp)
+- [ ] [Mail Delivery](04_Graph_Algorithms/Mail_Delivery.cpp)
+- [ ] [De Bruijn Sequence](04_Graph_Algorithms/De_Bruijn_Sequence.cpp)
+- [ ] [Teleporters Path](04_Graph_Algorithms/Teleporters_Path.cpp)
+- [ ] [Hamiltonian Flights](04_Graph_Algorithms/Hamiltonian_Flights.cpp)
+- [ ] [Knight's Tour](04_Graph_Algorithms/Knights_Tour.cpp)
+- [ ] [Download Speed](04_Graph_Algorithms/Download_Speed.cpp)
+- [ ] [Police Chase](04_Graph_Algorithms/Police_Chase.cpp)
+- [ ] [School Dance](04_Graph_Algorithms/School_Dance.cpp)
+- [ ] [Distinct Routes](04_Graph_Algorithms/Distinct_Routes.cpp)
 
 ### 05. Range Queries (1 Solved)
 - [x] [Static Range Sum Queries](05_Range_Queries/Staric_range_sum.cpp)
@@ -52,9 +83,9 @@ This directory contains my solutions to the **[CSES Problem Set](https://cses.fi
 ### 08. String Algorithms (1 Solved)
 - [x] [String Matching](08_String_Algorithms/string_matching.cpp)
 
-### 11. Sliding Window Problems (1 / 11 Solved)
+### 11. Sliding Window Problems (2 / 11 Solved)
 - [x] [Sliding Window Sum](11_Sliding_Window_Problems/Sliding_window_sum.cpp)
-- [ ] [Sliding Window Minimum](11_Sliding_Window_Problems/Sliding_window_minimum.cpp)
+- [x] [Sliding Window Minimum](11_Sliding_Window_Problems/Sliding_window_minimum.cpp)
 - [ ] [Sliding Window Xor](11_Sliding_Window_Problems/Sliding_window_xor.cpp)
 - [ ] [Sliding Window Or](11_Sliding_Window_Problems/Sliding_window_or.cpp)
 - [ ] [Sliding Window Distinct Values](11_Sliding_Window_Problems/Sliding_window_distinct_values.cpp)
