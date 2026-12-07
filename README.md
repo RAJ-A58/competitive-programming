@@ -72,16 +72,12 @@ Summary of live contest rounds and historical performance:
 - **Round 1074 (Div. 4)**: 2 problems solved (A, B) — Fast Div. 4 warmup.
 - **Round 2285**: 3 problems solved (A, B, C) — Reached **1462 (Specialist)** peak!
 
-👉 *See contest history and problem links in [CF Contests/README.md](CF%20Contests/README.md)*
-
 ---
 
 ## 📁 Repository Structure
 
 ```text
 competitive-programming/
-├── CF Contests/                       # Contest history & round logs
-│   └── README.md
 ├── CSES/                              # CSES problem set (18 categories, 35 solved)
 │   ├── 01_Introductory/               # 14 problems
 │   ├── 02_Sorting_Searching/          # 9 problems
