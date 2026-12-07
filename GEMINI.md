@@ -20,3 +20,6 @@
 - Always preserve the fast I/O boilerplate from `Template.cpp`.
 - Never insert complete solutions when requested to set up templates or files.
 - The local judge is triggered via `judge.py` or `.\judge.bat` (`Ctrl+Shift+B` in VS Code).
+
+## 4. Active Profiles
+- **Codeforces Handle**: `SobelFilter` (https://codeforces.com/profile/SobelFilter) — always fetch live stats/rating from this handle.

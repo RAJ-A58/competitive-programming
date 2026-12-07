@@ -1,6 +1,6 @@
 # 🚀 Competitive Programming
 
-[![Codeforces Rating](https://img.shields.io/badge/Codeforces-1394%20(Max%201462%20Specialist)-cyan?logo=codeforces)](https://codeforces.com/profile/Raj0106)
+[![Codeforces Profile](https://img.shields.io/badge/Codeforces-SobelFilter_(Fresh_Start)-blue?logo=codeforces)](https://codeforces.com/profile/SobelFilter)
 [![CSES Solved](https://img.shields.io/badge/CSES-35%20Solved-brightgreen)](https://cses.fi/problemset/)
 [![Total Solved](https://img.shields.io/badge/Total%20Solved-97%2B%20Problems-orange)]()
 [![Language](https://img.shields.io/badge/Language-C%2B%2B-00599C?logo=c%2B%2B)]()
@@ -13,9 +13,9 @@ A structured repository containing clean, optimized, and documented solutions to
 
 | Platform | Handle | Rating / Rank | Problems Solved |
 | :--- | :--- | :--- | :--- |
-| **Codeforces** | [@Raj0106](https://codeforces.com/profile/Raj0106) | **1394** (Pupil) *(Peak: **1462 Specialist**)* | **62** in repo *(+1 upsolve staged)* / **94+** on profile |
+| **Codeforces** | [@SobelFilter](https://codeforces.com/profile/SobelFilter) | **Unrated** *(Fresh Start — Prev: [@Raj0106](https://codeforces.com/profile/Raj0106) 1462 Specialist)* | **62** in repo *(+1 upsolve staged)* |
 | **CSES** | [CSES Profile](https://cses.fi/problemset/) | 35 Solved | **35** *(Graph & Sliding Window templates ready)* |
-| **Total Practice Solved** | — | — | **97+ in Repo** *(129+ overall)* |
+| **Total Practice Solved** | — | — | **97+ in Repo** |
 
 ---
 

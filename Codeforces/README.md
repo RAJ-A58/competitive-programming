@@ -1,11 +1,10 @@
 # ⚔️ Codeforces Solutions
 
-Solutions to problems from [Codeforces](https://codeforces.com/profile/Raj0106) written in modern C++, organized strictly by difficulty/rating brackets.
+Solutions to problems from [Codeforces](https://codeforces.com/profile/SobelFilter) written in modern C++, organized strictly by difficulty/rating brackets.
 
-**Handle:** [@Raj0106](https://codeforces.com/profile/Raj0106)  
-**Current Rating:** **1394** (Pupil)  
-**Max Rating:** **1462** (Specialist)  
-**Total Problems Solved:** **62** *(44 in 800-1100, 14 in 1200-1400, 4 in 1500+)*
+**Active Handle:** [@SobelFilter](https://codeforces.com/profile/SobelFilter) *(Fresh Start — Previous Peak: [@Raj0106](https://codeforces.com/profile/Raj0106) 1462 Specialist)*  
+**Current Rating:** **Unrated** (Starting fresh sequence-wise)  
+**Total Problems Solved in Repo:** **62** *(44 in 800-1100, 14 in 1200-1400, 4 in 1500+)*
 
 ---
 
