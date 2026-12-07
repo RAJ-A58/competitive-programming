@@ -1,25 +1,11 @@
-# Competitive Programming Workspace Guidelines & Rules
+# CSES Problem Set Workspace Guidelines & Rules
 
-## 1. Directory Structure & Problem Organization
-- **Practice Problems (`Codeforces/`)**:
-  - `Rating_0800_1100/`: Fundamental problems rated 800–1100.
-  - `Rating_1200_1400/`: Intermediate problems rated 1200–1400.
-  - `Rating_1500_plus/`: Advanced problems rated 1500 and higher.
-  - `Upsolve/`: Problems from contests or practice sets that were attempted but not yet solved during contest time.
-- **CSES Problem Set (`CSES/`)**:
-  - Organized strictly by category (e.g., `01_Introductory`, `02_Sorting_Searching`, `04_Graph_Algorithms`, `11_Sliding_Window_Problems`, etc.).
+## 1. Repository Focus & Directory Structure
+- This repository is dedicated wholly to the **CSES Problem Set (`CSES/`)**, organized strictly by category:
+  - `01_Introductory/`, `02_Sorting_Searching/`, `03_Dynamic_Programming/`, `04_Graph_Algorithms/`, `05_Range_Queries/`, `06_Tree_Algorithms/`, `07_Mathematics/`, `08_String_Algorithms/`, `09_Geometry/`, `10_Advanced_Techniques/`, `11_Sliding_Window_Problems/`, `12_Interactive_Problems/`, `13_Bitwise_Operations/`, `14_Construction_Problems/`, `15_Advanced_Graph_Problems/`, `16_Counting_Problems/`, `17_Additional_Problems_I/`, `18_Additional_Problems_II/`.
 
-## 2. Contest & Upsolve Workflow (Always Follow)
-- **Contest Problems**:
-  - When contest problems are solved, they should be categorized and placed/moved into the appropriate rating bracket folder (`Rating_0800_1100`, `Rating_1200_1400`, or `Rating_1500_plus`) according to their official rating or typical contest problem difficulty (Div. 2 / Div. 3 tier).
-- **Unsolved / Target Upsolve Problems**:
-  - Any problem not solved during the live contest round is placed into `Codeforces/Upsolve/` with a boilerplate template.
-  - Once successfully solved and verified with the local judge, move the file from `Upsolve/` to its corresponding `Rating_...` folder.
-
-## 3. Template & Local Judge
+## 2. Template & Local Judge
 - Always preserve the fast I/O boilerplate from `Template.cpp`.
 - Never insert complete solutions when requested to set up templates or files.
 - The local judge is triggered via `judge.py` or `.\judge.bat` (`Ctrl+Shift+B` in VS Code).
-
-## 4. Active Profiles
-- **Codeforces Handle**: `SobelFilter` (https://codeforces.com/profile/SobelFilter) — always fetch live stats/rating from this handle.
+- Update `CSES/README.md` and `README.md` checkboxes and solved counts as problems are completed.
