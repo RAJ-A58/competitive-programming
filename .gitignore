@@ -28,3 +28,6 @@
 # OS-generated files
 .DS_Store
 Thumbs.db
+
+# Personal local roadmap (keep private, not pushed to public repo)
+ROADMAP.md

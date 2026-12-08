@@ -30,7 +30,7 @@ A structured repository dedicated to clean, optimized, and documented C++ soluti
 | 17 | **Additional Problems I** | 0 | — | ⚪ Planned |
 | 18 | **Additional Problems II** | 0 | — | ⚪ Planned |
 
-👉 *See the full problem-by-problem checklist in [CSES/README.md](CSES/README.md) and the daily CP grind plan in [ROADMAP.md](ROADMAP.md)*
+👉 *See the full problem-by-problem checklist in [CSES/README.md](CSES/README.md)*
 
 ---
 
@@ -59,7 +59,6 @@ competitive-programming/
 │   ├── 18_Additional_Problems_II/
 │   └── README.md
 ├── Template.cpp                       # Fast I/O & CP boilerplate
-├── ROADMAP.md                         # Pure CP daily schedule (CSES + Codeforces)
 ├── judge.py                           # One-command Local Judge script
 ├── judge.bat / judge.ps1              # Local Judge terminal wrappers
 ├── GEMINI.md                          # Repository workflow & organization rules
