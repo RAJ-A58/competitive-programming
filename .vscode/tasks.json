@@ -5,6 +5,9 @@
             "label": "Local Judge: Test Active File",
             "type": "shell",
             "command": "python",
+            "linux": {
+                "command": "python3"
+            },
             "args": [
                 "${workspaceFolder}/judge.py",
                 "${file}"
@@ -30,6 +33,9 @@
             "label": "Local Judge: Interactive Run",
             "type": "shell",
             "command": "python",
+            "linux": {
+                "command": "python3"
+            },
             "args": [
                 "${workspaceFolder}/judge.py",
                 "${file}",
@@ -52,6 +58,9 @@
             "label": "Local Judge: Add Sample Test",
             "type": "shell",
             "command": "python",
+            "linux": {
+                "command": "python3"
+            },
             "args": [
                 "${workspaceFolder}/judge.py",
                 "${file}",
@@ -77,6 +86,16 @@
                 "-o",
                 "${fileDirname}\\${fileBasenameNoExtension}.exe"
             ],
+            "linux": {
+                "command": "/usr/bin/g++",
+                "args": [
+                    "-fdiagnostics-color=always",
+                    "-g",
+                    "${file}",
+                    "-o",
+                    "${fileDirname}/${fileBasenameNoExtension}"
+                ]
+            },
             "options": {
                 "cwd": "${fileDirname}"
             },
