@@ -29,5 +29,6 @@
 .DS_Store
 Thumbs.db
 
-# Personal local roadmap (keep private, not pushed to public repo)
-ROADMAP.md
+# Personal local practice & todo (not pushed to public CSES repo)
+TODO.md
+CF_Practice/

@@ -98,3 +98,16 @@ This directory contains my solutions to the **[CSES Problem Set](https://cses.fi
 
 ### 12. Interactive Problems (1 Solved)
 - [x] [Hidden Integer](12_Interactive_Problems/hidden_number.cpp)
+
+### 13. Bitwise Operations (0 / 11 Solved)
+- [ ] [Counting Bits](13_Bitwise_Operations/Counting_Bits.cpp)
+- [ ] [Maximum Xor Subarray](13_Bitwise_Operations/Maximum_Xor_Subarray.cpp)
+- [ ] [Maximum Xor Subset](13_Bitwise_Operations/Maximum_Xor_Subset.cpp)
+- [ ] [Number of Subset Xors](13_Bitwise_Operations/Number_of_Subset_Xors.cpp)
+- [ ] [K Subset Xors](13_Bitwise_Operations/K_Subset_Xors.cpp)
+- [ ] [All Subarray Xors](13_Bitwise_Operations/All_Subarray_Xors.cpp)
+- [ ] [Xor Pyramid Peak](13_Bitwise_Operations/Xor_Pyramid_Peak.cpp)
+- [ ] [Xor Pyramid Diagonal](13_Bitwise_Operations/Xor_Pyramid_Diagonal.cpp)
+- [ ] [Xor Pyramid Row](13_Bitwise_Operations/Xor_Pyramid_Row.cpp)
+- [ ] [SOS Bit Problem](13_Bitwise_Operations/SOS_Bit_Problem.cpp)
+- [ ] [And Subset Count](13_Bitwise_Operations/And_Subset_Count.cpp)

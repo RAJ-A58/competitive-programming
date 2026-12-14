@@ -23,7 +23,7 @@ A structured repository dedicated to clean, optimized, and documented C++ soluti
 | 10 | **Advanced Techniques** | 0 | 24+ | ⚪ Planned |
 | 11 | **Sliding Window Problems** | 2 | 11 | 🟢 In Progress *(9 templates ready)* |
 | 12 | **Interactive Problems** | 1 | 6+ | 🟢 In Progress |
-| 13 | **Bitwise Operations** | 0 | — | ⚪ Planned |
+| 13 | **Bitwise Operations** | 0 | 11 | 🟢 In Progress *(11 templates ready)* |
 | 14 | **Construction Problems** | 0 | — | ⚪ Planned |
 | 15 | **Advanced Graph Problems** | 0 | — | ⚪ Planned |
 | 16 | **Counting Problems** | 0 | — | ⚪ Planned |
@@ -51,7 +51,7 @@ competitive-programming/
 │   ├── 10_Advanced_Techniques/
 │   ├── 11_Sliding_Window_Problems/    # 2 solved + 9 templates ready
 │   ├── 12_Interactive_Problems/       # 1 solved
-│   ├── 13_Bitwise_Operations/
+│   ├── 13_Bitwise_Operations/         # 11 templates ready
 │   ├── 14_Construction_Problems/
 │   ├── 15_Advanced_Graph_Problems/
 │   ├── 16_Counting_Problems/
