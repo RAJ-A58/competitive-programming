@@ -29,6 +29,5 @@
 .DS_Store
 Thumbs.db
 
-# Personal local practice & todo (not pushed to public CSES repo)
+# Personal local todo (not pushed to public repo)
 TODO.md
-CF_Practice/
