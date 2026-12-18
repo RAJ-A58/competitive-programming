@@ -9,3 +9,5 @@
 - Never insert complete solutions when requested to set up templates or files.
 - The local judge is triggered via `judge.py` or `.\judge.bat` (`Ctrl+Shift+B` in VS Code).
 - Update `CSES/README.md` and `README.md` checkboxes and solved counts as problems are completed.
+- Whenever questions are solved, remove them from `TODO.md` so `TODO.md` stays short and focused only on remaining problems.
+- Always add concise documentation comments (Approach + Time/Space Complexity) to newly solved `.cpp` files before committing and pushing.
