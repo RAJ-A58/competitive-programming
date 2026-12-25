@@ -28,6 +28,3 @@
 # OS-generated files
 .DS_Store
 Thumbs.db
-
-# Personal local todo (not pushed to public repo)
-TODO.md
