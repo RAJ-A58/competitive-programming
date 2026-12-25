@@ -1,29 +1,42 @@
-#include <bits/stdc++.h>
+// Problem: Sliding Window Sum
+// CSES Problem Set - Sliding Window Problems
+// Link: https://cses.fi/problemset/task/3220
+// Approach: Generate the array using the given linear congruential recurrence,
+//           then slide a fixed-size window [i..j] of length k across arr,
+//           maintaining the running sum by adding arr[j] and subtracting arr[i],
+//           and XORing each complete window sum into ans.
+// Complexity: O(n) time and O(n) space.
 
+#include<bits/stdc++.h>
 using namespace std;
+using ll=long long;
 
 int main(){
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
-    long long n,k;
+
+    int n,k;
     cin >> n >> k;
-    vector<long long> arr(n);
-    arr.reserve(n);
-    long long x,a,b,c;
+    ll x,a,b,c;
     cin >> x >> a >> b >> c;
-    arr[0] = x;
-    for (long long i = 1; i < n; i++) {
-        arr[i] = (1LL * a * arr[i - 1] + b) % c;
+    vector<ll> arr(n);
+    arr[0]=x;
+    for(int i=1;i<n;i++){
+        arr[i]=(a*arr[i-1]+b)%c;
     }
-    long long sum=0;
-    for(long long i=0;i<k;i++){
-        sum+=arr[i];
+    int i=0;
+    ll sum=0;
+    ll ans=0;
+    for(int j=0;j<n;j++){
+        if(j-i+1 < k){
+            sum+=arr[j];
+        }
+        else{
+            sum+=arr[j];
+            ans^=sum;
+            sum-=arr[i];
+            i++;
+        }
     }
-    long long ansxor=sum;
-    for(long long i=k;i<n;i++){
-        sum+=arr[i];
-        sum-=arr[i-k];
-        ansxor^=sum;
-    }
-    cout << ansxor << "\n";
+    cout << ans << "\n";
 }
