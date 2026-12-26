@@ -1,57 +1,47 @@
 // Problem: Sliding Window Minimum
 // CSES Problem Set - Sliding Window Problems
 // Link: https://cses.fi/problemset/task/3214
+// Approach: Maintain a monotonic increasing deque of (value, index) pairs over the
+//           sliding window [i..j] of size k. Pop elements >= arr[j] from the back,
+//           push arr[j], take dq.front().first as the window minimum, and pop from the
+//           front if its index equals the outgoing index i.
+// Complexity: O(n) time and O(n) space.
 
-#include <bits/stdc++.h>
+#include<bits/stdc++.h>
 using namespace std;
-#define ll long long
+using ll=long long;
 
-void solve() {
-    int n, k;
-    cin >> n >> k;
-    vector<ll> arr(n);
-    int x, a, b, c;
-    cin >> x >> a >> b >> c;
-    
-    // Generate the array
-    arr[0] = x;
-    for(int i = 1; i < n; i++){
-        arr[i] = (1LL * a * arr[i-1] + b) % c;
-    }
-    
-    ll ans = 0;
-    // dq stores pairs of {value, index}
-    deque<pair<ll, int>> dq; 
-    
-    for(int i = 0; i < n; i++) {
-        // 1. Remove elements from the back that are greater than or equal to current
-        while(!dq.empty() && dq.back().first >= arr[i]) {
-            dq.pop_back();
-        }
-        
-        // 2. Add current element to the deque
-        dq.push_back({arr[i], i});
-        
-        // 3. Remove the front element if it has fallen out of the window [i - k + 1, i]
-        if(!dq.empty() && dq.front().second <= i - k) {
-            dq.pop_front();
-        }
-        
-        // 4. Once we hit index k-1, our window is full and we start XORing the minimums
-        if(i >= k - 1) {
-            ans ^= dq.front().first;
-        }
-    }
-    
-    cout << ans << "\n";
-}
-
-int main() {
-    // Fast I/O
+int main(){
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
-    solve();
+    int n,k;
+    cin >> n >> k;
+    ll x,a,b,c;
+    cin >> x >> a >> b >> c;
+    vector<ll> arr(n);
+    arr[0]=x;
+    for(int i=1;i<n;i++){
+        arr[i]=(a*arr[i-1]+b)%c;
+    }
+    int i=0;
+    ll ans=0;
+    deque<pair<int,int>> dq;
+    for(int j=0;j<n;j++){
+        // Keep deque monotonically increasing so the minimum is always at the front
+        while(!dq.empty() && dq.back().first>=arr[j]){
+            dq.pop_back();
+        }
+        dq.push_back({arr[j],j});
+        if(j-i+1 < k) continue;
+        else{
+            ans=ans ^ dq.front().first;
 
-    return 0;
+            if(dq.front().second==i){
+                dq.pop_front();
+            }
+            i++;
+        }
+    }
+    cout << ans << '\n';
 }

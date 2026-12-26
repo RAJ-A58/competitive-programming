@@ -1,13 +1,13 @@
 # 📚 CSES Problem Set
 
-[![CSES Solved](https://img.shields.io/badge/CSES-35%20Solved-brightgreen)](https://cses.fi/problemset/)
+[![CSES Solved](https://img.shields.io/badge/CSES-36%20Solved-brightgreen)](https://cses.fi/problemset/)
 [![Language](https://img.shields.io/badge/Language-C%2B%2B-00599C?logo=c%2B%2B)]()
 
 A structured repository dedicated to clean, optimized, and documented C++ solutions for the **[CSES Problem Set](https://cses.fi/problemset/)**. Organized strictly by CSES categories, with a one-command local judge and fast I/O template.
 
 ---
 
-## 📊 Progress Overview (35 Solved)
+## 📊 Progress Overview (36 Solved)
 
 | # | Section | Solved | Total | Status |
 | :---: | :--- | :---: | :---: | :--- |
@@ -21,7 +21,7 @@ A structured repository dedicated to clean, optimized, and documented C++ soluti
 | 08 | **String Algorithms** | 1 | 17 | 🟢 In Progress |
 | 09 | **Geometry** | 0 | 7+ | ⚪ Planned |
 | 10 | **Advanced Techniques** | 0 | 24+ | ⚪ Planned |
-| 11 | **Sliding Window Problems** | 2 | 11 | 🟢 In Progress *(9 templates ready)* |
+| 11 | **Sliding Window Problems** | 3 | 11 | 🟢 In Progress *(8 templates ready)* |
 | 12 | **Interactive Problems** | 1 | 6+ | 🟢 In Progress |
 | 13 | **Bitwise Operations** | 0 | 11 | 🟢 In Progress *(11 templates ready)* |
 | 14 | **Construction Problems** | 0 | — | ⚪ Planned |
@@ -49,7 +49,7 @@ competitive-programming/
 │   ├── 08_String_Algorithms/          # 1 solved
 │   ├── 09_Geometry/
 │   ├── 10_Advanced_Techniques/
-│   ├── 11_Sliding_Window_Problems/    # 2 solved + 9 templates ready
+│   ├── 11_Sliding_Window_Problems/    # 3 solved + 8 templates ready
 │   ├── 12_Interactive_Problems/       # 1 solved
 │   ├── 13_Bitwise_Operations/         # 11 templates ready
 │   ├── 14_Construction_Problems/
