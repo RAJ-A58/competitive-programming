@@ -2,7 +2,7 @@
 
 This directory contains my solutions to the **[CSES Problem Set](https://cses.fi/problemset/)** in modern C++.
 
-**Total Solved:** 36 / 400
+**Total Solved:** 37 / 400
 
 ---
 
@@ -83,11 +83,11 @@ This directory contains my solutions to the **[CSES Problem Set](https://cses.fi
 ### 08. String Algorithms (1 Solved)
 - [x] [String Matching](08_String_Algorithms/string_matching.cpp)
 
-### 11. Sliding Window Problems (3 / 11 Solved)
+### 11. Sliding Window Problems (4 / 11 Solved)
 - [x] [Sliding Window Sum](11_Sliding_Window_Problems/Sliding_window_sum.cpp)
 - [x] [Sliding Window Minimum](11_Sliding_Window_Problems/Sliding_window_minimum.cpp)
 - [x] [Sliding Window Xor](11_Sliding_Window_Problems/Sliding_window_xor.cpp)
-- [ ] [Sliding Window Or](11_Sliding_Window_Problems/Sliding_window_or.cpp)
+- [x] [Sliding Window Or](11_Sliding_Window_Problems/Sliding_window_or.cpp)
 - [ ] [Sliding Window Distinct Values](11_Sliding_Window_Problems/Sliding_window_distinct_values.cpp)
 - [ ] [Sliding Window Mode](11_Sliding_Window_Problems/Sliding_window_mode.cpp)
 - [ ] [Sliding Window Mex](11_Sliding_Window_Problems/Sliding_window_mex.cpp)
