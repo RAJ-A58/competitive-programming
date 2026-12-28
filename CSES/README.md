@@ -2,7 +2,7 @@
 
 This directory contains my solutions to the **[CSES Problem Set](https://cses.fi/problemset/)** in modern C++.
 
-**Total Solved:** 41 / 400
+**Total Solved:** 44 / 400
 
 ---
 
@@ -83,7 +83,7 @@ This directory contains my solutions to the **[CSES Problem Set](https://cses.fi
 ### 08. String Algorithms (1 Solved)
 - [x] [String Matching](08_String_Algorithms/string_matching.cpp)
 
-### 11. Sliding Window Problems (8 / 11 Solved)
+### 11. Sliding Window Problems (11 / 11 Solved) ✅
 - [x] [Sliding Window Sum](11_Sliding_Window_Problems/Sliding_window_sum.cpp)
 - [x] [Sliding Window Minimum](11_Sliding_Window_Problems/Sliding_window_minimum.cpp)
 - [x] [Sliding Window Xor](11_Sliding_Window_Problems/Sliding_window_xor.cpp)
@@ -92,9 +92,9 @@ This directory contains my solutions to the **[CSES Problem Set](https://cses.fi
 - [x] [Sliding Window Mode](11_Sliding_Window_Problems/Sliding_window_mode.cpp)
 - [x] [Sliding Window Mex](11_Sliding_Window_Problems/Sliding_window_mex.cpp)
 - [x] [Sliding Window Median](11_Sliding_Window_Problems/Sliding_window_median.cpp)
-- [ ] [Sliding Window Cost](11_Sliding_Window_Problems/Sliding_window_cost.cpp)
-- [ ] [Sliding Window Inversions](11_Sliding_Window_Problems/Sliding_window_inversions.cpp)
-- [ ] [Sliding Window Advertisement](11_Sliding_Window_Problems/Sliding_window_advertisement.cpp)
+- [x] [Sliding Window Cost](11_Sliding_Window_Problems/Sliding_window_cost.cpp)
+- [x] [Sliding Window Inversions](11_Sliding_Window_Problems/Sliding_window_inversions.cpp)
+- [x] [Sliding Window Advertisement](11_Sliding_Window_Problems/Sliding_window_advertisement.cpp)
 
 ### 12. Interactive Problems (1 Solved)
 - [x] [Hidden Integer](12_Interactive_Problems/hidden_number.cpp)
