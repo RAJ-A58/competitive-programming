@@ -11,7 +11,7 @@ A structured repository dedicated to clean, optimized, and documented C++ soluti
 
 | # | Section | Solved | Total | Status |
 | :---: | :--- | :---: | :---: | :--- |
-| 01 | **Introductory Problems** | 14 | 19+ | 🟢 In Progress |
+| 01 | **Introductory Problems** | 14 | 24 | 🟢 In Progress *(10 templates ready)* |
 | 02 | **Sorting and Searching** | 9 | 35 | 🟢 In Progress |
 | 03 | **Dynamic Programming** | 0 | 19+ | ⚪ Planned |
 | 04 | **Graph Algorithms** | 5 | 36 | 🟢 In Progress *(31 templates ready)* |
@@ -39,7 +39,7 @@ A structured repository dedicated to clean, optimized, and documented C++ soluti
 ```text
 competitive-programming/
 ├── CSES/                              # CSES Problem Set (18 categories, 35 solved)
-│   ├── 01_Introductory/               # 14 solved
+│   ├── 01_Introductory/               # 14 solved + 10 templates ready
 │   ├── 02_Sorting_Searching/          # 9 solved
 │   ├── 03_Dynamic_Programming/
 │   ├── 04_Graph_Algorithms/           # 5 solved + 31 templates ready

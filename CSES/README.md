@@ -8,12 +8,13 @@ This directory contains my solutions to the **[CSES Problem Set](https://cses.fi
 
 ## Solved Problems Index
 
-### 01. Introductory Problems (14 Solved)
+### 01. Introductory Problems (14 / 24 Solved)
 - [x] [Weird Algorithm](01_Introductory/Weird_algo.cpp)
 - [x] [Missing Number](01_Introductory/Missing_num.cpp)
 - [x] [Repetitions](01_Introductory/Repititoons.cpp)
 - [x] [Increasing Array](01_Introductory/Increasing_array.cpp)
 - [x] [Permutations](01_Introductory/permutations.cpp)
+- [ ] [Number Spiral](01_Introductory/Number_Spiral.cpp)
 - [x] [Two Knights](01_Introductory/Two_knights.cpp)
 - [x] [Two Sets](01_Introductory/Two_sets.cpp)
 - [x] [Bit Strings](01_Introductory/bit_Strings.cpp)
@@ -21,8 +22,17 @@ This directory contains my solutions to the **[CSES Problem Set](https://cses.fi
 - [x] [Coin Piles](01_Introductory/Coin_piles.cpp)
 - [x] [Palindrome Reorder](01_Introductory/Palindrome_Reorder.cpp)
 - [x] [Gray Code](01_Introductory/Gray_code.cpp)
+- [ ] [Tower of Hanoi](01_Introductory/Tower_of_Hanoi.cpp)
+- [ ] [Creating Strings](01_Introductory/Creating_Strings.cpp)
 - [x] [Apple Division](01_Introductory/Apple_division.cpp)
-- [x] [Grid Coloring](01_Introductory/Grid_coloring.cpp)
+- [ ] [Chessboard and Queens](01_Introductory/Chessboard_and_Queens.cpp)
+- [ ] [Raab Game I](01_Introductory/Raab_Game_I.cpp)
+- [ ] [Mex Grid Construction](01_Introductory/Mex_Grid_Construction.cpp)
+- [ ] [Knight Moves Grid](01_Introductory/Knight_Moves_Grid.cpp)
+- [x] [Grid Coloring I](01_Introductory/Grid_coloring.cpp)
+- [ ] [Digit Queries](01_Introductory/Digit_Queries.cpp)
+- [ ] [String Reorder](01_Introductory/String_Reorder.cpp)
+- [ ] [Grid Path Description](01_Introductory/Grid_Path_Description.cpp)
 
 ### 02. Sorting and Searching (9 Solved)
 - [x] [Distinct Numbers](02_Sorting_Searching/Dist_Numbers.cpp)

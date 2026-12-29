@@ -28,3 +28,6 @@
 # OS-generated files
 .DS_Store
 Thumbs.db
+
+# Personal local todo (not pushed to public CSES repo)
+TODO.md
