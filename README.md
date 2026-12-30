@@ -13,7 +13,7 @@ A structured repository dedicated to clean, optimized, and documented C++ soluti
 | :---: | :--- | :---: | :---: | :--- |
 | 01 | **Introductory Problems** | 14 | 24 | 🟢 In Progress *(10 templates ready)* |
 | 02 | **Sorting and Searching** | 9 | 35 | 🟢 In Progress |
-| 03 | **Dynamic Programming** | 0 | 19+ | ⚪ Planned |
+| 03 | **Dynamic Programming** | 0 | 23 | 🟢 In Progress *(23 templates ready)* |
 | 04 | **Graph Algorithms** | 5 | 36 | 🟢 In Progress *(31 templates ready)* |
 | 05 | **Range Queries** | 1 | 19+ | 🟢 In Progress |
 | 06 | **Tree Algorithms** | 0 | 16 | ⚪ Planned |
@@ -38,10 +38,10 @@ A structured repository dedicated to clean, optimized, and documented C++ soluti
 
 ```text
 competitive-programming/
-├── CSES/                              # CSES Problem Set (18 categories, 35 solved)
+├── CSES/                              # CSES Problem Set (18 categories, 44 solved)
 │   ├── 01_Introductory/               # 14 solved + 10 templates ready
 │   ├── 02_Sorting_Searching/          # 9 solved
-│   ├── 03_Dynamic_Programming/
+│   ├── 03_Dynamic_Programming/        # 23 templates ready
 │   ├── 04_Graph_Algorithms/           # 5 solved + 31 templates ready
 │   ├── 05_Range_Queries/              # 1 solved
 │   ├── 06_Tree_Algorithms/
